@@ -1,0 +1,47 @@
+{
+    "GolfAgent": {
+        "checkpoints": [
+            {
+                "steps": 499996,
+                "file_path": "Assets/MLAgentsResults\\golf_05\\GolfAgent\\GolfAgent-499996.onnx",
+                "reward": 1.4148376436894805,
+                "creation_time": 1778253049.6571848,
+                "auxillary_file_paths": [
+                    "Assets/MLAgentsResults\\golf_05\\GolfAgent\\GolfAgent-499996.pt"
+                ]
+            },
+            {
+                "steps": 999997,
+                "file_path": "Assets/MLAgentsResults\\golf_05\\GolfAgent\\GolfAgent-999997.onnx",
+                "reward": 1.498540921039902,
+                "creation_time": 1778254059.5665383,
+                "auxillary_file_paths": [
+                    "Assets/MLAgentsResults\\golf_05\\GolfAgent\\GolfAgent-999997.pt"
+                ]
+            },
+            {
+                "steps": 1000004,
+                "file_path": "Assets/MLAgentsResults\\golf_05\\GolfAgent\\GolfAgent-1000004.onnx",
+                "reward": 1.4983149816099244,
+                "creation_time": 1778254059.5846202,
+                "auxillary_file_paths": [
+                    "Assets/MLAgentsResults\\golf_05\\GolfAgent\\GolfAgent-1000004.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1000004,
+            "file_path": "Assets/MLAgentsResults\\golf_05\\GolfAgent.onnx",
+            "reward": 1.4983149816099244,
+            "creation_time": 1778254059.5846202,
+            "auxillary_file_paths": [
+                "Assets/MLAgentsResults\\golf_05\\GolfAgent\\GolfAgent-1000004.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.1+cpu"
+    }
+}

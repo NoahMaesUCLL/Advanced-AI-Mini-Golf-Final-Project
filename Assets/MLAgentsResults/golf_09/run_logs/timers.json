@@ -1,0 +1,320 @@
+{
+    "name": "root",
+    "gauges": {
+        "GolfAgent.Policy.Entropy.mean": {
+            "value": 1.1945505142211914,
+            "min": 1.1945505142211914,
+            "max": 1.416867733001709,
+            "count": 25
+        },
+        "GolfAgent.Policy.Entropy.sum": {
+            "value": 23855.173828125,
+            "min": 23853.0078125,
+            "max": 29758.47265625,
+            "count": 25
+        },
+        "GolfAgent.Environment.EpisodeLength.mean": {
+            "value": 5.145007680491552,
+            "min": 5.109413202933985,
+            "max": 6.477757009345795,
+            "count": 25
+        },
+        "GolfAgent.Environment.EpisodeLength.sum": {
+            "value": 16747.0,
+            "min": 16718.0,
+            "max": 17328.0,
+            "count": 25
+        },
+        "GolfAgent.Step.mean": {
+            "value": 499997.0,
+            "min": 19995.0,
+            "max": 499997.0,
+            "count": 25
+        },
+        "GolfAgent.Step.sum": {
+            "value": 499997.0,
+            "min": 19995.0,
+            "max": 499997.0,
+            "count": 25
+        },
+        "GolfAgent.Policy.ExtrinsicValueEstimate.mean": {
+            "value": 0.15899689495563507,
+            "min": -1.3218871355056763,
+            "max": 0.15899689495563507,
+            "count": 25
+        },
+        "GolfAgent.Policy.ExtrinsicValueEstimate.sum": {
+            "value": 517.534912109375,
+            "min": -3627.25830078125,
+            "max": 517.534912109375,
+            "count": 25
+        },
+        "GolfAgent.Environment.CumulativeReward.mean": {
+            "value": -0.3715112290532541,
+            "min": -2.6546040691251442,
+            "max": -0.32696667493864773,
+            "count": 25
+        },
+        "GolfAgent.Environment.CumulativeReward.sum": {
+            "value": -1209.2690505683422,
+            "min": -7098.411280840635,
+            "max": -1070.161927074194,
+            "count": 25
+        },
+        "GolfAgent.Policy.ExtrinsicReward.mean": {
+            "value": -0.3715112290532541,
+            "min": -2.6546040691251442,
+            "max": -0.32696667493864773,
+            "count": 25
+        },
+        "GolfAgent.Policy.ExtrinsicReward.sum": {
+            "value": -1209.2690505683422,
+            "min": -7098.411280840635,
+            "max": -1070.161927074194,
+            "count": 25
+        },
+        "GolfAgent.Losses.PolicyLoss.mean": {
+            "value": 0.023220194061286746,
+            "min": 0.017729704495286568,
+            "max": 0.028473535203374922,
+            "count": 25
+        },
+        "GolfAgent.Losses.PolicyLoss.sum": {
+            "value": 0.04644038812257349,
+            "min": 0.022252416145056485,
+            "max": 0.056947070406749845,
+            "count": 25
+        },
+        "GolfAgent.Losses.ValueLoss.mean": {
+            "value": 0.607134939233462,
+            "min": 0.607134939233462,
+            "max": 1.465780383348465,
+            "count": 25
+        },
+        "GolfAgent.Losses.ValueLoss.sum": {
+            "value": 1.214269878466924,
+            "min": 0.6588719387849172,
+            "max": 2.0314241647720337,
+            "count": 25
+        },
+        "GolfAgent.Policy.LearningRate.mean": {
+            "value": 7.904497365199994e-06,
+            "min": 7.904497365199994e-06,
+            "max": 0.000293853002049,
+            "count": 25
+        },
+        "GolfAgent.Policy.LearningRate.sum": {
+            "value": 1.5808994730399987e-05,
+            "min": 1.5808994730399987e-05,
+            "max": 0.0005692548102484,
+            "count": 25
+        },
+        "GolfAgent.Policy.Epsilon.mean": {
+            "value": 0.10263480000000003,
+            "min": 0.10263480000000003,
+            "max": 0.19795099999999996,
+            "count": 25
+        },
+        "GolfAgent.Policy.Epsilon.sum": {
+            "value": 0.20526960000000005,
+            "min": 0.11800379999999998,
+            "max": 0.3897516000000001,
+            "count": 25
+        },
+        "GolfAgent.Policy.Beta.mean": {
+            "value": 0.0001414765199999999,
+            "min": 0.0001414765199999999,
+            "max": 0.004897754899999999,
+            "count": 25
+        },
+        "GolfAgent.Policy.Beta.sum": {
+            "value": 0.0002829530399999998,
+            "min": 0.0002829530399999998,
+            "max": 0.009488604840000001,
+            "count": 25
+        },
+        "GolfAgent.IsTraining.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 25
+        },
+        "GolfAgent.IsTraining.sum": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 25
+        }
+    },
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1778257739",
+        "python_version": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\Noah\\Documents\\GitHub\\Advanced AI Mini Gold\\mlagents-env\\Scripts\\mlagents-learn assets/config/golf.yaml --run-id=golf_09 --results-dir Assets/MLAgentsResults --force",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.1+cpu",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1778258371"
+    },
+    "total": 631.4127684999257,
+    "count": 1,
+    "self": 0.0047079999931156635,
+    "children": {
+        "run_training.setup": {
+            "total": 0.05276910006068647,
+            "count": 1,
+            "self": 0.05276910006068647
+        },
+        "TrainerController.start_learning": {
+            "total": 631.3552913998719,
+            "count": 1,
+            "self": 1.1099502590950578,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 7.750546100083739,
+                    "count": 1,
+                    "self": 7.750546100083739
+                },
+                "TrainerController.advance": {
+                    "total": 622.4592879409902,
+                    "count": 100968,
+                    "self": 0.950204238994047,
+                    "children": {
+                        "env_step": {
+                            "total": 514.2476232931949,
+                            "count": 100968,
+                            "self": 488.17702779895626,
+                            "children": {
+                                "SubprocessEnvManager._take_step": {
+                                    "total": 25.330168498447165,
+                                    "count": 100968,
+                                    "self": 2.0605424721725285,
+                                    "children": {
+                                        "TorchPolicy.evaluate": {
+                                            "total": 23.269626026274636,
+                                            "count": 68257,
+                                            "self": 23.269626026274636
+                                        }
+                                    }
+                                },
+                                "workers": {
+                                    "total": 0.7404269957914948,
+                                    "count": 100968,
+                                    "self": 0.0,
+                                    "children": {
+                                        "worker_root": {
+                                            "total": 622.5482425077353,
+                                            "count": 100968,
+                                            "is_parallel": true,
+                                            "self": 193.60807790374383,
+                                            "children": {
+                                                "steps_from_proto": {
+                                                    "total": 0.0013789997901767492,
+                                                    "count": 1,
+                                                    "is_parallel": true,
+                                                    "self": 0.00030199973843991756,
+                                                    "children": {
+                                                        "_process_rank_one_or_two_observation": {
+                                                            "total": 0.0010770000517368317,
+                                                            "count": 2,
+                                                            "is_parallel": true,
+                                                            "self": 0.0010770000517368317
+                                                        }
+                                                    }
+                                                },
+                                                "UnityEnvironment.step": {
+                                                    "total": 428.93878560420126,
+                                                    "count": 100968,
+                                                    "is_parallel": true,
+                                                    "self": 5.351477534277365,
+                                                    "children": {
+                                                        "UnityEnvironment._generate_step_input": {
+                                                            "total": 5.168557278579101,
+                                                            "count": 100968,
+                                                            "is_parallel": true,
+                                                            "self": 5.168557278579101
+                                                        },
+                                                        "communicator.exchange": {
+                                                            "total": 406.7673508946318,
+                                                            "count": 100968,
+                                                            "is_parallel": true,
+                                                            "self": 406.7673508946318
+                                                        },
+                                                        "steps_from_proto": {
+                                                            "total": 11.651399896712974,
+                                                            "count": 100968,
+                                                            "is_parallel": true,
+                                                            "self": 4.958189661614597,
+                                                            "children": {
+                                                                "_process_rank_one_or_two_observation": {
+                                                                    "total": 6.693210235098377,
+                                                                    "count": 201936,
+                                                                    "is_parallel": true,
+                                                                    "self": 6.693210235098377
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        "trainer_advance": {
+                            "total": 107.26146040880121,
+                            "count": 100968,
+                            "self": 1.1190256127156317,
+                            "children": {
+                                "process_trajectory": {
+                                    "total": 57.457678196486086,
+                                    "count": 100968,
+                                    "self": 57.39411629643291,
+                                    "children": {
+                                        "RLTrainer._checkpoint": {
+                                            "total": 0.0635619000531733,
+                                            "count": 1,
+                                            "self": 0.0635619000531733
+                                        }
+                                    }
+                                },
+                                "_update_policy": {
+                                    "total": 48.684756599599496,
+                                    "count": 48,
+                                    "self": 36.85495680035092,
+                                    "children": {
+                                        "TorchPPOOptimizer.update": {
+                                            "total": 11.829799799248576,
+                                            "count": 1440,
+                                            "self": 11.829799799248576
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "trainer_threads": {
+                    "total": 6.998889148235321e-07,
+                    "count": 1,
+                    "self": 6.998889148235321e-07
+                },
+                "TrainerController._save_models": {
+                    "total": 0.03550639981403947,
+                    "count": 1,
+                    "self": 0.013783899834379554,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 0.021722499979659915,
+                            "count": 1,
+                            "self": 0.021722499979659915
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "GolfAgent": {
+        "checkpoints": [
+            {
+                "steps": 499996,
+                "file_path": "Assets/MLAgentsResults\\golf_04\\GolfAgent\\GolfAgent-499996.onnx",
+                "reward": 0.8961738266962037,
+                "creation_time": 1778251208.0683613,
+                "auxillary_file_paths": [
+                    "Assets/MLAgentsResults\\golf_04\\GolfAgent\\GolfAgent-499996.pt"
+                ]
+            },
+            {
+                "steps": 500002,
+                "file_path": "Assets/MLAgentsResults\\golf_04\\GolfAgent\\GolfAgent-500002.onnx",
+                "reward": 0.8966092044804955,
+                "creation_time": 1778251208.0878112,
+                "auxillary_file_paths": [
+                    "Assets/MLAgentsResults\\golf_04\\GolfAgent\\GolfAgent-500002.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 500002,
+            "file_path": "Assets/MLAgentsResults\\golf_04\\GolfAgent.onnx",
+            "reward": 0.8966092044804955,
+            "creation_time": 1778251208.0878112,
+            "auxillary_file_paths": [
+                "Assets/MLAgentsResults\\golf_04\\GolfAgent\\GolfAgent-500002.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.1+cpu"
+    }
+}
